@@ -117,3 +117,8 @@ ORDER BY rfm_total_score DESC;
 
 
 FROM rfm;
+
+
+
+
+<img width="1366" height="768" alt="powerbi " src="https://github.com/user-attachments/assets/2dc154ee-7ab8-45eb-9d60-709c91ed691a" />
